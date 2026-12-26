@@ -47,4 +47,4 @@ node --test
 
 When updating the source, copy `src/index.js` to `docs/lib.js` before testing. The suite checks byte parity. Serve `docs/` via static HTTP or select **Deploy from a branch** and **/docs** in GitHub Pages.
 
-For the certified payroll handoff, see [WH347Pack](https://wh347.shihaoeth.site/?utm_source=github_oss&utm_medium=repo_pages&utm_campaign=quality_wave_a). To prepare the project's progress billing documents, see [PayApp Pack](https://payapp.shihaoeth.site/?utm_source=github_oss&utm_medium=repo_pages&utm_campaign=quality_wave_a).
+For the certified payroll handoff, see [WH347Pack](https://wh347.anvildeck.com/?utm_source=github_oss&utm_medium=repo_pages&utm_campaign=quality_wave_a). To prepare the project's progress billing documents, see [PayApp Pack](https://payapp.anvildeck.com/?utm_source=github_oss&utm_medium=repo_pages&utm_campaign=quality_wave_a).
